@@ -54,6 +54,22 @@ auto fancy_math(auto x, auto y, auto z) {
 }
 ```
 
+Initially only `return`, `while`, and `if` will be supported for control flow
+
+```
+auto things(auto input) {
+  if (input > 5) {
+    return input * 3;
+  } else {
+    auto i = 0;
+    auto total = 0;
+    while (i < 100) {
+      total += (i++);
+    }
+    return total;
+}
+```
+
 Questions
 
  * are values const by default?
